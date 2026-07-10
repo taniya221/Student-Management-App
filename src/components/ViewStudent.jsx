@@ -27,8 +27,8 @@ const ViewStudent = () => {
   <img src={Value.Avatar} className="card-img-top" alt="..."/>
  <div className="card-body">
        <b>Name:</b><p classNme="card-text">{Value.Name}</p>
-      <b>Class</b><p classNme="card-text">{Value.Class}</p>
-    <b>Admission</b><p className="card-text">{Value.Admission}</p>
+      <b>Class:</b><p classNme="card-text">{Value.Class}</p>
+    <b>Admission:</b><p className="card-text">{Value.Admission}</p>
     <button className="btn btn-success">
      View Details
     </button>
